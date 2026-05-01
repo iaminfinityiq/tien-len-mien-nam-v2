@@ -18,7 +18,9 @@ This game is a terminal-based game, and is also played locally, not the window t
 2. If the terminal tells you to input the player names (The terminal shows `P1:` or `P2:`), then type the players' names
 3. If it is your turn, then type a number corresponding to the actions you are going to do. For example, consider this situation:
 ```
-Player 1, you are at Hà Nội                                             HP: 10000/10000                                                         Damage: 100 HP
+Player 1, you are at Hà Nội
+HP: 10000/10000
+Damage: 100 HP
 HP to max HP ratio: 100%
 Poison damage: 10 HP                                                    Taking 0 HP/turn from poison.                                           
 Currently, you can perform the following actions:
