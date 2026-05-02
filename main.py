@@ -4,7 +4,7 @@ from os import system
 from sys import exit
 
 def cls():
-	system("clear")
+	system("clear") # compatible for my Pydroid on Android lol
 
 def petc():
 	input("Press Enter to continue...")
@@ -121,9 +121,9 @@ def kim_jong_un_button(map, player_idx):
 		
 		map.map[map.at[1-player_idx]].hp = 100000
 		map.map[map.at[1-player_idx]].tower_owner = map.players[player_idx].id
-		print(f"{map.players[1-player_idx].name}, {city.name} is no longer yours")
+		print(f"{map.players[1-player_idx].name}, {map.map[map.at[1-player_idx]].name} is no longer yours")
 		petc()
-		print(f"{map.players[player_idx].name}, {city.name} is now yours")
+		print(f"{map.players[player_idx].name}, {map.map[map.at[1-player_idx]].name} is now yours")
 		petc()
 
 def attack(map, player_idx):
